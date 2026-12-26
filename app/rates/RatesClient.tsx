@@ -146,7 +146,7 @@ export default function Rates() {
         { location: "Midtown", sedan: 60, suv: 80 },
         { location: "Midland", sedan: 260, suv: 300 },
         { location: "Montreal", sedan: 1000, suv: 1100 },
-        { location: "Muskoka", sedan: 380, suv: 420 },
+        { location: "Muskoka Lakes", sedan: 380, suv: 420 },
       ],
     },
 
